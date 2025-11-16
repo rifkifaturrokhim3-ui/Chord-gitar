@@ -1,0 +1,60 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  text-align: center;
+  color: #1e3a8a;
+}
+
+header p {
+  text-align: center;
+  color: #4b5563;
+  margin-top: 4px;
+}
+
+.search-bar {
+  margin: 20px 0;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 16px;
+}
+
+.chord-list .chord-card {
+  background: #e0f2fe;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.chord-list .chord-card h3 {
+  margin: 0;
+  color: #1e40af;
+}
+
+.chord-list .chord-card pre {
+  background: #fef3c7;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}

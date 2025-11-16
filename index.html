@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kumpulan Chord Gitar Indonesia (API)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>KUMPULAN CHORD GITAR INDONESIA</h1>
+      <p>Data diambil dari API</p>
+    </header>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Cari lagu..." oninput="filterChords()">
+    </div>
+
+    <div id="chordList" class="chord-list">
+      <p>Loading chord...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
